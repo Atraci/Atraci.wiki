@@ -20,4 +20,5 @@ Thanks for the community, we now support different languages below:
 - Français
 - Polski
 - Português
+
 ... keep updating
