@@ -10,7 +10,7 @@ Please check our [issue lists](https://github.com/Atraci/Atraci/issues) first an
 2. Run `grunt build` then `grunt run` first to make sure your code would pass our linters.
 3. File a Pull Request to Atraci and put fix #xxxxx on commit title or leave message about what you are going to fix in commit message with issue number. In this way, we can easily know which issue is going to be fixed when landing this patch.
 4. We will start to test the patch and leave comments on your patch about what you can improve and make sure your coding style is aligned with us and nothing is broken.
-5. After all of these, if your patch is approved, please help us squash all your commits into one ! After doing this, we can make our commit history more clean and we can easily find out what the regress is and backout any code that breaks our functionalities. If you are not familiar with this, don't worry, we already made one screencast for you ! [Please check it here](https://asciinema.org/a/11230).
+5. After all of these, if your patch is approved, please help us squash all your commits into one ! After doing this, we can make our commit history more clean and we can easily find out what the regress is and backout any code that breaks our functionalities. If you are not familiar with this, don't worry, we already made one screencast for you ! [Please check it here](https://asciinema.org/a/11269).
 
 ### Some notes
 
