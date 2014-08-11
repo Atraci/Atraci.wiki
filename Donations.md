@@ -2,8 +2,6 @@ As we grow bigger every day, we are having more and more expenses And its not re
 
 atraciapp@gmail.com
 
-(This is our main mail account, but the main maintainer is busy on something for a while and may not respond, so before he is back, please send to our another maintainer's mail eragonj+atraciapp@eragonj.me)
-
 ## What we use the money for:
 
 - Web server
