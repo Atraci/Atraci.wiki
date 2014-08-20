@@ -1,13 +1,13 @@
 As an addicted Atraci user, you must need to know some missing shortcuts in Atraci.
 
 ## Play and Pause songs
-* whitespace
-* multimedia key for play / pause
+* Spacebar
+* Multimedia key for Play / Pause
 
 ## Play next song
-* right-arrow key
-* multimedia key for next song
+* Right arrow key
+* Multimedia key for Next Song
 
 ## Play previous song
-* left-arrow key
-* multimedia key for previous song
+* Left arrow key
+* Multimedia key for Previous Song
