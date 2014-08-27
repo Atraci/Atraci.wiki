@@ -27,5 +27,11 @@ Thanks for the community, we now support :
 - Български
 - Nederlands
 - العربية
+- 简体中文
+- Türkçe
+- українська
+- Македонски
+- Cymraeg
+- Bahasa Indonesia
 
 ... keep updating
