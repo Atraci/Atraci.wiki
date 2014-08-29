@@ -2,6 +2,7 @@
 **It aims to solve for common issues that may or may not be beyond Atraci's control.**
 
 1) Running Linux, I get an error "_error while loading shared libraries libudev.so.0 cannot open shared object file : no such file or directory_"
+
 1) To fix the udev problem. The proper solution would be:
 
 for 64 bit: `sudo ln -s /usr/lib/x86_64-linux-gnu/libudev.so /usr/lib/libudev.so.0`
