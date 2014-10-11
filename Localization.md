@@ -33,5 +33,5 @@ Thanks for the community, we now support :
 - Македонски
 - Cymraeg
 - Bahasa Indonesia
-
+- Русский
 ... keep updating
