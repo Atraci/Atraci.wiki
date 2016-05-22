@@ -1,6 +1,5 @@
 As we grow bigger every day, we are having more and more expenses And its not really easy to pay it from the founders pocket :( So if you feel like you wanna help and have a couple of dollars, feel free to send us at: 
 
-How can someone send you money ?? paypal ?
 atraciapp@gmail.com
 
 ## What we use the money for:
